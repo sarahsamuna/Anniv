@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Un hommage rempli d'amour à une maman exceptionnelle.">
+  <title>Joyeux anniversaire Maman</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #171614;
+      --paper: #f5f0e8;
+      --muted: #82796e;
+      --gold: #b79a68;
+      --line: rgba(183,154,104,.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--paper);
+      background:
+        radial-gradient(ellipse at 15% 10%, rgba(183,154,104,.14), transparent 35%),
+        radial-gradient(ellipse at 90% 90%, rgba(183,154,104,.10), transparent 34%),
+        var(--ink);
+      font-family: "DM Sans", sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 34px 18px;
+    }
+    .page {
+      width: min(920px, 100%);
+      position: relative;
+      overflow: hidden;
+      padding: clamp(30px, 7vw, 76px);
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(255,255,255,.035), rgba(255,255,255,.008));
+      box-shadow: 0 28px 90px rgba(0,0,0,.38);
+      animation: appear 1s ease both;
+    }
+    .page::before, .page::after {
+      content: "";
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      border: 1px solid rgba(183,154,104,.22);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .page::before { top: -105px; left: -95px; }
+    .page::after { bottom: -110px; right: -95px; }
+    .topline {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      color: var(--gold);
+      font-size: 10px;
+      letter-spacing: .32em;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+    .topline::before, .topline::after {
+      content: "";
+      width: 48px;
+      height: 1px;
+      background: var(--line);
+    }
+    h1 {
+      margin: 0;
+      text-align: center;
+      font: 500 clamp(42px, 8vw, 76px)/.98 "Cormorant Garamond", serif;
+      letter-spacing: -.035em;
+    }
+    .subtitle {
+      text-align: center;
+      margin: 18px 0 42px;
+      color: var(--gold);
+      font: italic 500 clamp(17px, 3vw, 22px) "Cormorant Garamond", serif;
+      letter-spacing: .04em;
+    }
+    .ornament {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 12px;
+      margin: 0 auto 34px;
+      color: var(--gold);
+    }
+    .ornament span { width: 58px; height: 1px; background: var(--line); }
+    .ornament b { font-size: 17px; font-weight: 400; }
+    .message {
+      max-width: 700px;
+      margin: 0 auto;
+      padding-left: clamp(18px, 4vw, 34px);
+      border-left: 1px solid var(--line);
+      font: italic 400 clamp(19px, 3.2vw, 27px)/1.65 "Cormorant Garamond", serif;
+      color: #f3eee7;
+    }
+    .message p { margin: 0 0 20px; }
+    .message p:last-child { margin-bottom: 0; }
+    .message .closing {
+      color: #d8c39e;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 46px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+    }
+    @keyframes appear {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @media (max-width: 560px) {
+      body { padding: 14px 10px; }
+      .page { padding: 34px 22px; }
+      .subtitle { margin-bottom: 32px; }
+      .message { line-height: 1.55; }
+      .message p { margin-bottom: 16px; }
+      footer { margin-top: 34px; }
+    }
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; background: #171614; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <div class="topline">Un hommage en quelques mots</div>
+    <h1>Joyeux anniversaire<br>Maman</h1>
+    <div class="subtitle">À celle dont l’amour a construit notre histoire</div>
+    <div class="ornament" aria-hidden="true"><span></span><b>✧</b><span></span></div>
+
+    <article class="message">
+      <p>« Regarder cette photo d’autrefois et la voir côtoyer celles d’aujourd’hui, c’est voir toute une vie de sacrifices silencieux, de nuits courtes, de mains tendues et de prières.</p>
+      <p>Nous avons grandi, les années ont défilé, mais ta force, ta patience et ton amour sont restés notre plus grand socle.</p>
+      <p>Aujourd’hui, toute la famille se tient là, fière de ce que tu as bâti en nous.</p>
+      <p class="closing">Joyeux anniversaire Maman, merci d’avoir été notre lumière depuis le tout premier jour. »</p>
+    </article>
+
+    <footer>Avec tout notre amour · Ta famille</footer>
+  </main>
+</body>
+</html>
